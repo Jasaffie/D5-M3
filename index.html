@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="stylesheet" href="assets/css/style.css"/>
+    <title>Desafío - Todo List</title>
+  </head>
+  <body>
+    <main>
+      <h1>Todo List</h1>
+      <header>
+        <label>Nueva Tarea</label>
+        <input type="text" id="nuevaTarea" value=""/>
+        <button id="btnAgregar">Agregar</button>
+      </header>
+      <hr/>
+      <div id="infoTareas">
+        <p id="infoId">ID</p>
+        <p>Tareas</p>
+      </div>
+      <section>
+        <ul id="listaTareas"></ul>
+      </section>
+      <div id="resultados">
+        <h2>Total Tareas: <span id="totalTareas"></span></h2>
+        <h2>Realizadas: <span id="tareasRealizadas"></span></h2>
+      </div>
+    </main>
+    <script src="./assets/js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,74 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  background-image: linear-gradient(
+    -225deg,
+    #69eacb 0%,
+    #eaccf8 48%,
+    #6654f1 100%
+  );
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  margin: 50px;
+  text-align: center;
+}
+
+section {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+#nuevaTarea {
+  width: 300px;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 50px;
+}
+
+#btnAgregar {
+  background-color: rgb(76, 136, 241);
+  color: white;
+}
+
+#infoTareas {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#infoId {
+  margin-right: 30px;
+  padding-left: 20px;
+}
+
+#resultados {
+  text-align: center;
+  margin: 20px 0px 30px 0px;
+}
+
+h2 {
+  font-size: larger;
+  font-weight: bold;
+}
+
+#check {
+    margin: 10px;
+}
+
+#check:checked {
+  accent-color: rgb(76, 136, 241);
+}
+
+#eliminar {
+  background-color: rgb(159, 105, 203);
+  color: white;
+}
